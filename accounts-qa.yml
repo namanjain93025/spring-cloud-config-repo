@@ -2,7 +2,7 @@ build:
   version: "2.0"
 
 accounts:
-  message: "Welcome to EazyBank accounts related QA  owner (naman jain)APIs "
+  message: "Welcome to EazyBank accounts related QA  owner (naman jain 3rd year undergraduate student)APIs "
   contactDetails:
     name: "Smitha Ray - QA Lead"
     email: "{cipher}4059c8c34bec47fc41a6d3ef4abe5b63d56b63ea1335a84bfa892c896cc8c96360b864a86b0d998c55cab41ac2328eab"
