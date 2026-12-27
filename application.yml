@@ -1,9 +1,9 @@
 spring:
   application:
     name: configserver
-  profiles:
+  # profiles:
     # active: native
-     active: git
+     # active: git
   cloud:
     config:
       server:
