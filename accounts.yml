@@ -5,7 +5,7 @@ accounts:
   message: "Welcome to EazyBank accounts related local APIs "
   contactDetails:
     name: "John Doe - Developer"
-    email: "john@eazybank.com"
+    email: "{cipher}4059c8c34bec47fc41a6d3ef4abe5b63d56b63ea1335a84bfa892c896cc8c96360b864a86b0d998c55cab41ac2328eab"
   onCallSupport:
     - (555) 555-1234
     - (555) 523-1345
